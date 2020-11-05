@@ -14,6 +14,7 @@ Once the project has been created, the Digital Edition Tools may be used to furt
 
 A Collection may Contain one or many Publications e.g. the Collection _Letters to my Mother_ may contain several letters (publications)
 
+### Tools (choose Publisher)
 ![Publisher Tool](https://github.com/slsfi/digital_edition_documentation/blob/main/assets/tools_menu.JPG)
 
 ### Collections
