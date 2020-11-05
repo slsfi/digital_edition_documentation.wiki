@@ -1,6 +1,6 @@
 # Welcome to the Digital Edition wiki!
 
-## Project Contents
+## Project Modules
 * Digital Edition Web (Ionic/Angular Webapp)
   * https://github.com/slsfi/digital_edition_web
 * Digital Edition API (Flask/Python)
