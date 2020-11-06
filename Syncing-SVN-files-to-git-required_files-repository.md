@@ -9,6 +9,14 @@ Once one has a configuration file written, the tool can operate through a simple
 
 Or, if required, the script can be run through other automated means. (Jenkins, etc.)
 
+#### Authentication
+The tool authenticates towards SVN using a username and password, which is tested and confirmed compatible with Apache's mod_dav_svn module.
+The tool has no built-in authentication system for the git repository, and instead relies on git handling that side.
+
+It is thus necessary to have a passwordless SSH key set up for the user running the tool, in case the git repository is a private one.
+
+Details on how to set up SSH key access for git can be seen here: https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh
+
 #### Technical details
 The git_svn_synctool operates by creating local copies of both the SVN primary repo and the git secondary repo, and ensures that any changes in the SVN repo are replicated in the git repo, optionally inside a subfolder.
 
