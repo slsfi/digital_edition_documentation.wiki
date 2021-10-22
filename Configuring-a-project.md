@@ -2,7 +2,7 @@ This is a work-in-progress documentation of the different options available in c
 ***
 # Home page configuration, "frontpageConfig"
 <code>"frontpageConfig": {\
-    "imageOrientationIsPortrait": false,\</code>
+    "imageOrientationIsPortrait": false,</code>
     `"imageOnRightIfPortrait": false,`
     `"siteTitleOnTopOfImageInMobileModeIfPortrait": false,`
     `"imageUrl": "assets/images/frontpage-image-landscape.jpg",`
