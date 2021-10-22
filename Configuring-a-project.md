@@ -16,6 +16,7 @@ This option is not in production yet.
 `},`
 ## "imageOrientationIsPortrait" – boolean
 If set to true, the home page consists of two columns when the viewport size > 900px. One column contains the home page image and the other the rest of the page content. This is useful if the image layout is portrait. If the viewport size < 900 px the page content reflows to one column with the image on top.
+
 If set to false, the default home page layout is used where a landscape image fills the page width.
 
 ## "imageOnRightIfPortrait" – boolean
