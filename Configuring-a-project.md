@@ -1,8 +1,8 @@
 This is a work-in-progress documentation of the different options available in config_sample.json.
 ***
 # Home page configuration, "frontpageConfig"
-<code>"frontpageConfig": {\
-    "imageOrientationIsPortrait": false,</code>
+`"frontpageConfig": {`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"imageOrientationIsPortrait": false,`
     `"imageOnRightIfPortrait": false,`
     `"siteTitleOnTopOfImageInMobileModeIfPortrait": false,`
     `"imageUrl": "assets/images/frontpage-image-landscape.jpg",`
