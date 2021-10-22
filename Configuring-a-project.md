@@ -1,6 +1,7 @@
 This is a work-in-progress documentation of the different options available in config_sample.json.
 ***
 # Home page configuration, "frontpageConfig"
+This option is not in production yet.
 `"frontpageConfig": {`\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"imageOrientationIsPortrait": false,`\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"imageOnRightIfPortrait": false,`\
