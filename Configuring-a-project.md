@@ -27,6 +27,10 @@ _False: Landscape image on frontpage._
 
 _True: Portrait image on frontpage._
 
+![Frontpage image in mobile mode with portrait image](https://raw.githubusercontent.com/slsfi/digital_edition_documentation/main/assets/frontpage-portrait-image-mobile.png)
+
+_True: Square image in portrait mode on a small screen._
+
 ## "imageOnRightIfPortrait" – boolean
 Applies only if "imageOrientationIsPortrait" is set to true. If set to true, the portrait image is on the right side of the text content. If set to false, it's on the left side.
 
@@ -40,10 +44,6 @@ Path or url to an image file which is used as the home page image. If "imageOrie
 
 ## "portraitImageUrlInMobileMode" – string
 Applies only if "imageOrientationIsPortrait" is set to true. Path or url to an image file which is used as the home page image if the viewport size < 900 px. A square crop of the default image defined in "imageUrl" is recommended. If an empty string, the default image is used.
-
-![Frontpage image in mobile mode with portrait image](https://raw.githubusercontent.com/slsfi/digital_edition_documentation/main/assets/frontpage-portrait-image-mobile.png)
-
-_True: Square image in portrait mode on a small screen._
 
 ## "portraitImageAltText" – string
 Applies only if "imageOrientationIsPortrait" is set to true. Alt-text for the image.
