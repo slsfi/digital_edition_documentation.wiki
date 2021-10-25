@@ -18,8 +18,18 @@ This option is not in production yet.
 If set to true, the home page consists of two columns when the viewport size > 900px. One column contains the home page image and the other the rest of the page content. This is useful if the image layout is portrait. If the viewport size < 900 px the page content reflows to one column with the image on top.
 
 If set to false, the default home page layout is used where a landscape image fills the page width.
+
 ![Frontpage image in landscape mode](https://raw.githubusercontent.com/slsfi/digital_edition_documentation/main/assets/frontpage-landscape-image.png)
+
+_False: Landscape image on frontpage._
+
 ![Frontpage image in portrait mode](https://raw.githubusercontent.com/slsfi/digital_edition_documentation/main/assets/frontpage-portrait-image.png)
+
+_True: Portrait image on frontpage._
+
+![Frontpage image in mobile mode with portrait image](https://raw.githubusercontent.com/slsfi/digital_edition_documentation/main/assets/frontpage-portrait-image-mobile.png)
+
+_True: Portrait image on frontpage in mobile mode._
 
 ## "imageOnRightIfPortrait" – boolean
 Applies only if "imageOrientationIsPortrait" is set to true. If set to true, the portrait image is on the right side of the text content. If set to false, it's on the left side.
