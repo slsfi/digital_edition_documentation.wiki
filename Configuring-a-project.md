@@ -33,6 +33,8 @@ Applies only if "imageOrientationIsPortrait" is set to true. If set to true, the
 ## "siteTitleOnTopOfImageInMobileModeIfPortrait" – boolean
 Applies only if "imageOrientationIsPortrait" is set to true. If set to true, when viewport size < 900 px the title and subtitle of the site is shown on top of the home page image. If false, the title and subtitle is shown below the image at the top of the text content of the home page.
 
+![Title on top of image in portrait mode on small screen](https://raw.githubusercontent.com/slsfi/digital_edition_documentation/main/assets/frontpage-portrait-image-mobile-title-ontop.png)
+
 ## "imageUrl" – string
 Path or url to an image file which is used as the home page image. If "imageOrientationIsPortrait" is set to true, this should be an image with portrait layout. If false, the image should have a landscape layout.
 
