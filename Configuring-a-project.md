@@ -111,3 +111,7 @@ The following translations are required for this feature:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"Print"`\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`}`\
 `}`
+
+![Text download modal](https://raw.githubusercontent.com/slsfi/digital_edition_documentation/main/assets/textDownloadOptions.png)
+
+***
