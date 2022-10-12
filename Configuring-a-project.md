@@ -83,16 +83,18 @@ To disable downloading in a format you can either set its value to false or comp
 Print-format is not a download: the text opens in print-friendly html-format in a new window.
 
 The files that are served for downloading are the ones in the xml/inl, xml/est and xml/com folders in your project repository. The read-text (est) and comments (com) files are processed by the following xsl-stylesheets before being served:
-xslt/est_downloadable_xml.xsl
-xslt/est_downloadable_txt.xsl
-xslt/com_downloadable_xml.xsl
-xslt/com_downloadable_txt.xsl
+
+- xslt/est_downloadable_xml.xsl
+- xslt/est_downloadable_txt.xsl
+- xslt/com_downloadable_xml.xsl
+- xslt/com_downloadable_txt.xsl
 
 The introductions are served as they are in xml/inl without xsl-processing.
 
 A button for downloading will appear in the secondary toolbar in the introduction and read-views. Clicking the button opens a modal with download and print options. If "usePrintNotDownloadIcon" is set to true the icon for the button in the secondary toolbar is a print-icon rather than a download-button. This can be used if you don't want to enable downloading in xml or txt format, just enable opening the text in print-friendly html-format.
 
 The following translations are required for this feature:
+
 `"DownloadTexts": {`\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"Download"`\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"Title"`\
