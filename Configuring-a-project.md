@@ -58,7 +58,7 @@ Shows or hides the footer.
 
 ***
 # Enabling downloading and printing of introductions, read-texts and comments, "textDownloadOptions"
-Available since v2.2.0
+Available since digital_edition_web v2.2.0. Requires digital_edition_api [update](https://github.com/slsfi/digital_edition_api/tree/09eda8f970c0062714f17c71e90559089702b4d8).
 
 `"textDownloadOptions": {`\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"enabledIntroductionFormats": {`\
