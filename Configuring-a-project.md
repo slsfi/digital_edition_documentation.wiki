@@ -1,7 +1,6 @@
 This is a work-in-progress documentation of the different options available in config_sample.json.
 ***
 # Home page configuration, "frontpageConfig"
-This option is not in production yet.
 
 `"frontpageConfig": {`\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"imageOrientationIsPortrait": false,`\
@@ -58,3 +57,55 @@ Shows or hides the list of editions.
 Shows or hides the footer.
 
 ***
+# Enabling downloading and printing of introductions, read-texts and comments, "textDownloadOptions"
+Available since v2.2.0
+
+`"textDownloadOptions": {`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"enabledIntroductionFormats": {`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"xml": true,`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"print": true`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`},`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"enabledEstablishedFormats": {`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"xml": true,`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"txt": true,`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"print": true`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`},`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"enabledCommentsFormats": {`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"xml": true,`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"txt": true,`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"print": true`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`},`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"usePrintNotDownloadIcon": false`\
+`},`
+
+To disable downloading in a format you can either set its value to false or completely omit the property.
+
+Print-format is not a download: the text opens in print-friendly html-format in a new window.
+
+The files that are served for downloading are the ones in the xml/inl, xml/est and xml/com folders in your project repository. The read-text (est) and comments (com) files are processed by the following xsl-stylesheets before being served:
+xslt/est_downloadable_xml.xsl
+xslt/est_downloadable_txt.xsl
+xslt/com_downloadable_xml.xsl
+xslt/com_downloadable_txt.xsl
+
+The introductions are served as they are in xml/inl without xsl-processing.
+
+A button for downloading will appear in the secondary toolbar in the introduction and read-views. Clicking the button opens a modal with download and print options. If "usePrintNotDownloadIcon" is set to true the icon for the button in the secondary toolbar is a print-icon rather than a download-button. This can be used if you don't want to enable downloading in xml or txt format, just enable opening the text in print-friendly html-format.
+
+The following translations are required for this feature:
+`"DownloadTexts": {`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"Download"`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"Title"`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"Instructions"`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"InstructionsIntroduction"`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"CopyrightNotice"`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"CopyrightNoticeIntroduction"`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"Print"`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"Textsize"`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"TextLoadingError"`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"Format": {`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"XML"`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"TXT"`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"Print"`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`}`\
+`}`
